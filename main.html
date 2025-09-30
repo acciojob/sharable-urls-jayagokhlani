@@ -1,7 +1,30 @@
 <!DOCTYPE html>
 <html>
   <body>
-    <script type="text/javascript" src="./script.js">
+	  <form>
+		  <label for="name">name: </label>
+		  <input id="name" name="name"> <br><br>
+		   <label for="year">name: </label>
+		  <input id="year" name="year"><br><br>
+		  <button type="click" id="button">Submit</button>
+		  
+	  </form>
+	  <h3>https://loalhost:8080/</h3>
+    <script >
+		document.getElementById("button").addEventListener("click", function(e){
+	const name = document.getElementById("name").value.trim();
+	const year = document.getElementById("year").value.trim();
+
+	const param = new URLRequestParams();
+	if (name) param.append("name", name);
+	if(year) param.append("year", year); 
+
+	params.toString();
+	const url ="https://loalhost:8080/";
+	url += "?" + params;
+
+	document.getElementById("url").textContent = url;
+});
 </script>
   </body>
 
